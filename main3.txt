@@ -1,0 +1,10 @@
+Name       Math     English  CMPT     Average   Award       
+Kamau      100.0    100.0    100.0    100.00    Scholarship 
+
+--- Teacher Info ---
+Teacher: Mike, Subject: Math, Rating: Excellent
+Teacher: Dan, Subject: English, Rating: Excellent
+Teacher: Jon, Subject: CMPT, Rating: Excellent
+
+--- Parent Info ---
+Parent: Sierra, Present: New Car
